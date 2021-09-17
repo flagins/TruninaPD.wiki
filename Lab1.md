@@ -1,2 +1,2 @@
 Предложение:Формирование отчета
-[Диаграмма](http://127.0.0.1:57285/idef0/index.html?id=3)
+![](https://github.com/flagins/TruninaPD/blob/main/Lab1/model.png)
