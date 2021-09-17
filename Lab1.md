@@ -1,1 +1,2 @@
-Welcome to the TruninaPD wiki!
+Предложение:Формирование отчета
+![](src="../idef0/model.png?id=3&w=1024&h=768")
